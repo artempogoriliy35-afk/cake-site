@@ -84,7 +84,8 @@ footer {
   gap: 12px;
 }
 
-.order ul {
+.order ul,
+.fillings ul {
   list-style: none;
   padding: 0;
 }
