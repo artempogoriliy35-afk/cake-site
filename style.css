@@ -39,11 +39,18 @@ footer {
 
 /* Перша кнопка в .actions - Instagram, друга - Telegram */
 .actions .button:first-child {
-  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  background: linear-gradient(
+    45deg,
+    #f09433,
+    #e6683c,
+    #dc2743,
+    #cc2366,
+    #bc1888
+  );
 }
 
 .actions .button:last-child {
-  background-color: #229ed9;
+  background-color: #0077b6;
 }
 
 /* Заглушки замість фото і тексту */
