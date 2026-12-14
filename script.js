@@ -12,6 +12,7 @@ form.addEventListener("submit", function (event) {
   event.preventDefault();
 
   const product = document.querySelector("#product").value;
+  const amount = document.querySelector("#amount").value.trim();
   const date = dateInput.value;
   const filling = document.querySelector("#filling").value;
   const comment = document.querySelector("#comment").value.trim();
@@ -20,7 +21,11 @@ form.addEventListener("submit", function (event) {
   const parts = date.split("-");
   const niceDate = parts[2] + "." + parts[1] + "." + parts[0];
 
-  let text = "Хочу замовити: " + product + ". Дата: " + niceDate + ".";
+  let text = "Хочу замовити: " + product + ".";
+  if (amount !== "") {
+    text = text + " Вага/кількість: " + amount + ".";
+  }
+  text = text + " Дата: " + niceDate + ".";
   if (filling !== "") {
     text = text + " Начинка: " + filling + ".";
   }
