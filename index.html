@@ -58,6 +58,29 @@
           <li>Самовивіз: Намивський район, Миколаїв. Доставки немає</li>
           <li>Неділя - вихідний</li>
         </ul>
+        <form class="order-form">
+          <label for="product">Що замовити</label>
+          <select id="product" required>
+            <option value="">Оберіть</option>
+            <option>Бенто-тортик</option>
+            <option>Торт на замовлення</option>
+            <option>Набір капкейків</option>
+          </select>
+
+          <label for="date">На коли</label>
+          <input type="date" id="date" required />
+          <label for="filling">Начинки</label>
+          <select id="filling">
+            <option value="">Оберіть</option>
+            <option>Снікерс</option>
+            <option>Червоний оксамит</option>
+            <option>Ваніль-ягода</option>
+            <option>Наполеон</option>
+          </select>
+          <label for="comment">Коментар</label>
+          <textarea id="comment"></textarea>
+          <button type="submit">Замовити в Telegram</button>
+        </form>
       </section>
 
       <section class="gallery">
@@ -92,5 +115,6 @@
       </p>
       <p>Демо. Навчальний проєкт.</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

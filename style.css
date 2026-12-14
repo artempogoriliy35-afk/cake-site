@@ -99,3 +99,31 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Форма замовлення: поля одне під одним */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+  margin: 24px auto 0;
+  text-align: left;
+}
+
+.order-form select,
+.order-form input,
+.order-form textarea,
+.order-form button {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #d9c4ca;
+  border-radius: 8px;
+}
+
+.order-form button {
+  margin-top: 8px;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
