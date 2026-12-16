@@ -5,8 +5,10 @@ const telegramUsername = "olena_cakes_demo";
 const form = document.querySelector(".order-form");
 const dateInput = document.querySelector("#date");
 
-// Не дати вибрати дату в минулому: мінімум - сьогодні
-dateInput.min = new Date().toISOString().slice(0, 10);
+// Не дати вибрати дату в минулому: мінімум - через 3 дні
+const day = new Date();
+day.setDate(day.getDate() + 3);
+dateInput.min = day.toISOString().slice(0, 10);
 
 form.addEventListener("submit", function (event) {
   event.preventDefault();
