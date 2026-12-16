@@ -68,11 +68,16 @@
           </select>
 
           <label for="amount">Вага або кількість</label>
-          <input type="text" id="amount" placeholder="Наприклад: 2 кг або 12 шт" />
+          <input
+            type="text"
+            id="amount"
+            placeholder="Наприклад: 2 кг або 12 шт"
+          />
 
           <label for="date">На коли</label>
           <input type="date" id="date" required />
-          <label for="filling">Начинки</label>
+
+          <label for="filling">Начинка</label>
           <select id="filling">
             <option value="">Оберіть</option>
             <option>Снікерс</option>
@@ -80,8 +85,10 @@
             <option>Ваніль-ягода</option>
             <option>Наполеон</option>
           </select>
+
           <label for="comment">Коментар</label>
           <textarea id="comment"></textarea>
+
           <button type="submit">Замовити в Telegram</button>
         </form>
       </section>
